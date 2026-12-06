@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+buzzer.csv
+buzzer.h
+buzzer.wav
+buzzer.png
